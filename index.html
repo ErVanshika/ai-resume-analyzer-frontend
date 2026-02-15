@@ -1,0 +1,64 @@
+
+
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer | Amart Resume Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>AI Resume Analyzer</h1>
+        <p class="subtitle" > Analyze your resume using AI and get actionable improvement suggestions instantly.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Input Section -->
+        <section class="input-section">
+            <textarea id="resume-text" placeholder="Paste your resume text here..."></textarea>
+            <button id="analyze-btn">Analyze Resume</button>
+        </section>
+
+        <!-- Loading Spinner (Hidden by default) -->
+        <div id="loading-spinner" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyzing your resume...</p>
+        </div>
+
+        <!-- Results Section (Hidden by default) -->
+        <section id="results" class="hidden">
+            <h2>Analysis Results</h2>
+            <div class="results-grid">
+                <div class="result-card" id="ats-score">
+                    <h3>ATS Score</h3>
+                    <p id="ats-score-value"></p>
+                </div>
+                <div class="result-card" id="strengths">
+                    <h3>Strengths</h3>
+                    <ul id="strengths-list"></ul>
+                </div>
+                <div class="result-card" id="weaknesses">
+                    <h3>Weaknesses</h3>
+                    <ul id="weaknesses-list"></ul>
+                </div>
+                <div class="result-card" id="suggestions">
+                    <h3>Improvement Suggestions</h3>
+                    <ul id="suggestions-list"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 AI Resume Analyzer. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
